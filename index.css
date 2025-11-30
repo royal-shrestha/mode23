@@ -1,0 +1,343 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.cdnfonts.com/css/avenir-lt-pro');
+
+:root {
+    --black: #171717;
+}
+
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Noto Sans", sans-serif;
+
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+.container {
+    max-width: 1300px;
+    margin: auto;
+}
+
+
+/* header-start */
+.fixed {
+    position: sticky;
+    top: 0;
+    background: white;
+    z-index: 1000;
+}
+
+header {
+    text-transform: uppercase;
+    background: var(--black);
+    color: white;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.text-container {
+    width: 50%;
+    margin: auto;
+    padding-top: 13px;
+    padding-bottom: 13px;
+}
+
+/* header-end */
+
+/* nav-start */
+.logo img {
+    width: 125px;
+}
+
+.navigation {
+    font-size: 14px;
+    letter-spacing: 2px;
+    flex: 1;
+    padding: 20px;
+}
+
+.navigation ul {
+    gap: 70px;
+}
+
+.navigation ul li a {
+    color: var(--black);
+    text-transform: uppercase;
+}
+
+.action-navigation {
+    padding: 20px;
+}
+
+.action-navigation ul li {
+    font-size: 18px;
+}
+
+.bi-person {
+    font-size: 22px;
+}
+
+.bi-cart3 {
+    font-size: 22px;
+}
+
+.bi-heart {
+    position: relative;
+    font-size: 22px;
+}
+
+.abc {
+    content: '';
+    position: absolute;
+    background: var(--black);
+    color: white;
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    top: -11px;
+    right: -11px;
+    font-size: 12px;
+    text-align: center;
+
+}
+
+/* nav-end */
+
+/* cover-photo-start */
+.cover-photo {
+    width: 100%;
+    height: 565px;
+    object-fit: cover;
+
+}
+
+/* cover-photo-end */
+
+/* new-arrivals-start */
+.new-arrivals {
+    padding-top: 120px;
+}
+
+.card h2 {
+    font-family: "Avenir LT Pro 300", sans-serif;
+    font-size: 40px;
+    letter-spacing: 3px;
+}
+
+.card h4 {
+    font-family: "Noto Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+
+}
+
+.card {
+    border: none;
+    /* background: red; */
+}
+
+.image-box img {
+    width: 100%;
+    height: 550px;
+    object-fit: cover;
+    transition: 0.9s;
+
+}
+
+.image-box {
+    overflow: hidden;
+    position: relative;
+    margin-bottom: 20px;
+}
+.image-box:hover .order{
+    bottom: 0px;
+    opacity: 1;
+}
+.card:hover img{
+    filter: brightness(70%);
+    transform: scale(1.05);
+}
+
+.order {
+    color: black;
+    width: 100%;
+    bottom: -30px;
+    position: absolute;
+    height: 50px;
+    background: rgba(255, 255, 255, 0.7);
+    opacity: 0;
+    transition: opacity 0.9s ease, bottom 0.9s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 10px;
+    font-size: 18px;
+    font-weight: 350;
+}
+.test::before{
+    content:'';
+}
+.test{
+    position: relative;
+}
+
+.arrow-left button{
+    border: none;
+    background: none;
+    position: absolute;
+    left:-75px;
+    bottom:50%;
+}
+.arrow-right button{
+    border: none;
+    background: none;
+    position: absolute;
+    right:-75px;
+    bottom:50%;
+}
+
+.button{
+    margin-top: 20px;
+    border: 2px solid black;
+    letter-spacing: 1px;
+    font-size: 14px;
+    padding: 15px 55px;
+    background-color: white;
+    transition:0.5s;
+}
+.button:hover{
+    background: black;
+    color: white;
+}
+/* new-arrivals-end */
+
+/* video-start */
+.font-size-video{
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.image-box-small img {
+    width: 100%;
+    height: 335px;
+    object-fit: cover;
+    transition: 0.9s;
+
+}
+
+.image-box-small {
+    overflow: hidden;
+    position: relative;
+    margin-bottom: 20px;
+}
+.image-box-small:hover .order{
+    bottom: 0px;
+    opacity: 1;
+}
+.padding-top-button{
+    margin-top: 10px;
+}
+
+/* video-end */
+
+/* end-of-sale */
+.content img{
+    height: 450px;
+    object-fit: cover;
+    filter: brightness(80%);
+   
+}
+.button-center-img-left, .button-center-img-right{
+    position: relative;
+}
+.button-center-img-left::before{
+    z-index: 999;
+    content: '50%'; 
+    position: absolute;
+    transform: rotate(270deg);
+    top: 35%;
+    color: white;
+    font-size: 22px;
+    font-weight: 500;
+    letter-spacing: 2px;
+}
+.button-center-img-left::after{
+    content: '';
+    height: 15px;
+    width: 3px;
+    position: absolute;
+    background: white;
+    left:35px;
+}
+.button-center-img-right::after{
+    z-index: 999;
+    content: '50%'; 
+    position: absolute;
+    transform: rotate(90deg);
+    bottom: 35%;
+    right: 30px;
+    color: white;
+    font-size: 22px;
+    font-weight: 500;
+    letter-spacing: 2px;
+}
+.button-center-img-right::before{
+    z-index: 999;
+    content: '';
+    height: 15px;
+    width: 3px;
+    position: absolute;
+    background: white;
+    bottom:0px;
+    right: 40px;
+}
+.button-in-img{
+    position:absolute;
+    top:200px;
+    left: 230px;
+}
+.no-border{
+    border: none;
+    padding:15px 80px
+}
+.end-of-sale-relative{
+    position: relative;
+}
+
+
+.box-in-middle{
+    position: absolute;
+    left: 525px;
+    top: 200px;
+}
+.end-of-sale{
+    text-align: center;
+    padding: 25px 30px;
+    background: white;
+    color: black;
+}
+.end-of-sale h3{
+    font-size: 36px;
+    letter-spacing: 15px;
+    font-weight: 500px;
+}
+.end-of-sale p{
+    padding-top: 10px;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+.outer-border{
+    border: 2px solid white;
+    padding: 10px;
+}
